@@ -8,6 +8,10 @@ It uses [[https://github.com/karlicoss/kobuddy][kobuddy]] to extract data from K
 The name stands for K[oboD]rill.
 """
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.kobo import Highlight, get_highlights
 
 from orger import Queue

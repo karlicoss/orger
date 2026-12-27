@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.instapaper import is_todo, pages
 
 from orger import Queue

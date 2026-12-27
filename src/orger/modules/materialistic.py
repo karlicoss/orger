@@ -4,6 +4,10 @@ Module for Materialistic app for Hackernews
 https://play.google.com/store/apps/details?id=io.github.hidroh.materialistic
 """
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.hackernews.materialistic import saves
 
 from orger import Queue

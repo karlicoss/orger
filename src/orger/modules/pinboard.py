@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 import my.pinboard as pinboard
 
 from orger import Mirror

@@ -2,12 +2,14 @@
 from datetime import datetime
 
 from orger import Mirror
+from orger._hpi import require_hpi
 from orger.common import dt_heading, error
 from orger.inorganic import docview_link, literal, node
 
 
 class PdfView(Mirror):
     def get_items(self) -> Mirror.Results:
+        require_hpi()
         import my.pdfs as pdfs
 
         for pdf in sorted(

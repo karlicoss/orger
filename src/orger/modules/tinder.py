@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 # todo later, use .all?
 import my.tinder.android as tinder
 

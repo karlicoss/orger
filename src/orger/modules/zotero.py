@@ -6,6 +6,7 @@ from textwrap import indent, wrap
 from more_itertools import bucket
 
 from orger import Mirror
+from orger._hpi import require_hpi
 from orger.common import dt_heading, error
 from orger.inorganic import docview_link, literal, node
 
@@ -33,6 +34,7 @@ class Zotero(Mirror):
     DEFAULT_HEADER = Mirror.DEFAULT_HEADER + indent(colors_doc, '# ', lambda _line: True)
 
     def get_items(self) -> Mirror.Results:
+        require_hpi()
         from my import zotero
 
         errors = []

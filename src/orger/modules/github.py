@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+from orger._hpi import require_hpi
+
+require_hpi()
+
 import my.github.all as github
 
 from orger import Mirror, pandoc
