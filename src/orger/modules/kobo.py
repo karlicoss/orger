@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.kobo import Highlight, get_books_with_highlights
 
 from orger import Mirror

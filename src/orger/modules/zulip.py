@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from more_itertools import bucket
 from my.zulip.organization import messages
 

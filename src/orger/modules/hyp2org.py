@@ -12,6 +12,10 @@ Items get scheduled and appear on my org-mode agenda,
 so I can un/reschedule them if they don't require immediate attention.
 """
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.hypothesis import Highlight, highlights
 
 from orger import Queue

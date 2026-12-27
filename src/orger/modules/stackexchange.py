@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+from orger._hpi import require_hpi
+
+require_hpi()
+
 import my.stackexchange.stexport as se
 
 from orger import Mirror

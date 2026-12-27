@@ -3,6 +3,10 @@
 Better interface for reading saved reddit posts/comments
 """
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.reddit.all import saved
 
 from orger import Queue

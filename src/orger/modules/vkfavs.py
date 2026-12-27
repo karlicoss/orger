@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.vk.favorites import Favorite, favorites
 
 from orger import Mirror

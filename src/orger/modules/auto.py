@@ -7,6 +7,10 @@ from datetime import datetime
 from pprint import pformat
 from typing import Any
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from more_itertools import bucket
 from my.core.types import asdict
 

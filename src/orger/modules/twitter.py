@@ -2,6 +2,10 @@
 import datetime as dt
 from collections.abc import Iterable
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 # shit... this is annoying, need to 'nudge' the config so it picks up all.py override?
 import my.twitter.all as twi
 from my.core import Res

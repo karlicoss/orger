@@ -4,6 +4,7 @@ from __future__ import annotations
 from itertools import groupby
 
 from orger import Mirror
+from orger._hpi import require_hpi
 from orger.common import dt_heading, error
 from orger.inorganic import link, node
 
@@ -15,6 +16,7 @@ class YoutubeView(Mirror):
         return self.cmdline_args.mode
 
     def get_items(self) -> Mirror.Results:
+        require_hpi()
         from my.youtube.takeout import watched
 
         good = []

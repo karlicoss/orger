@@ -2,6 +2,10 @@
 from collections.abc import Iterable
 from itertools import chain
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 import my.roamresearch as roamresearch
 
 from orger import Mirror, pandoc

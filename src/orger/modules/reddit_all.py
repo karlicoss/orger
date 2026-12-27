@@ -3,6 +3,10 @@
 Read-only reddit mirror of comments, submissions and upvoted posts; everything except saved
 """
 
+from orger._hpi import require_hpi
+
+require_hpi()
+
 from my.reddit.all import comments, submissions, upvoted
 
 from orger import Mirror
